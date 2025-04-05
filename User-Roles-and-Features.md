@@ -34,70 +34,17 @@ Below are the core features and screens in the **Xplore NU** app, each explained
 
 ---
 
-### Home Screen
-- GPS-enabled map with "Start Tour" and quick navigation
-- Serves as the central hub for tour and event access
-- ![home](https://github.com/user-attachments/assets/d6f9c6be-c650-49c6-a1fb-8681a147cdc5)
-
----
-
-### Interactive Map
-- Explore the campus using POI markers
-- Includes search functionality and highlights recently visited places  
-- ![map](https://github.com/user-attachments/assets/a2703ded-6ea5-4437-a419-9c2bb132f1f5)
-
----
-
-### POI Detail View
-- Shows building information, photos, and associated events
-- Displayed when the user taps on a point of interest  
-- ![buildingdetails](https://github.com/user-attachments/assets/64b2ee83-f4ff-4853-89bc-710d2a726fc1)
-
----
-
-### Events List
-- Browse upcoming events with category filters (Academic, Sports, Cultural)
-- Search functionality to find specific events  
-- ![events](https://github.com/user-attachments/assets/ea11b070-e8b9-4c6e-9a53-64e1157cd752)
-
----
-
-### Event Detail View
-- Displays full information: event date, time, location, and description
-- View related images and organizer details  
-- ![eventdetails](https://github.com/user-attachments/assets/5165e7d5-e0b1-4333-b8e5-de43caf0e46c)
-
----
-
-### AMA Chatbot
-- Ask campus-related questions via an AI assistant
-- Provides real-time responses and suggested FAQs  
-- ![chatbot](https://github.com/user-attachments/assets/e2a684c2-2efc-483c-b60b-f78f480b6000)
-
----
-
-### Login Screen
-- Secure user login with email and password
-- "Forgot Password" link for easy recovery  
-- ![login](https://github.com/user-attachments/assets/7dbeb29d-2fe0-45ca-899c-748ccbcc4027)
-
----
-
-### Signup Screen
-- New users can register using full name, email, and password  
-- ![signup](https://github.com/user-attachments/assets/89d5e780-4836-4a29-b0f2-eb136d05c2f2)
-
----
-
-### Forgot Password
-- Email-based OTP verification to reset passwords securely  
-- ![forgotpassword](https://github.com/user-attachments/assets/eedcb4a0-97f8-4f19-976f-a3ac35cf9844)
-
----
-
-### Profile Screen
-- View and edit user profile
-- Navigate easily to other parts of the app  
-- ![profile](https://github.com/user-attachments/assets/f2603e55-c3fa-46ea-9fbb-f989d05c90cf)
+| Feature | Description |
+|--------|-------------|
+| **Home Screen** | GPS-enabled map with "Start Tour" and quick navigation |
+| **Interactive Map** | Explore the campus via POIs and search; shows recently visited places |
+| **POI Detail View** | View building descriptions, images, and nearby events |
+| **Events List** | Categorized list of events with filters and search |
+| **Event Detail View** | Full event details with venue, date, time, and images |
+| **AMA Chatbot** | Ask questions and get answers via an AI-powered chatbot |
+| **Login Screen** | Email/password login with forgot password link |
+| **Signup Screen** | Create an account with name, email, and password |
+| **Forgot Password** | Reset password via email OTP and update password |
+| **Profile Screen** | View and edit user profile with navigation options |
 
 ---
