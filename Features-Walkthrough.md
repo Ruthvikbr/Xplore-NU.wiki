@@ -50,7 +50,7 @@ Powered by **Gemini SDK**, this chatbot allows users to ask natural language que
 - Pre-loaded question suggestions appear as clickable chips.
 - Smart responses based on campus-related queries.
 
-### 📸 Screenshots
+### Screenshots
 
 **Chatbot Interface with Response**  
 <img src="https://github.com/user-attachments/assets/e2a684c2-2efc-483c-b60b-f78f480b6000" alt="Chatbot View" width="300"/>
