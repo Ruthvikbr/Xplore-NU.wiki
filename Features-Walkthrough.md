@@ -15,10 +15,11 @@ The self-guided tour allows users to navigate Northeastern University’s campus
 ### Screenshots
 
 **Map View with POIs**  
-<img src="https://github.com/user-attachments/assets/a2703ded-6ea5-4437-a419-9c2bb132f1f5" alt="Map View" width="300"/>
+<img src="https://github.com/user-attachments/assets/89109482-7fe4-4f0e-82cc-e59c10eed6c2" alt="Map" width="300"/>
+<img src="https://github.com/user-attachments/assets/ce266340-8f94-44ed-9e64-f5dfb4850bf4" alt="Map View" width="300"/>
 
 **Building Info (POI Detail)**  
-<img src="https://github.com/user-attachments/assets/64b2ee83-f4ff-4853-89bc-710d2a726fc1" alt="POI Detail" width="300"/>
+<img src="https://github.com/user-attachments/assets/1241e29e-8658-4d9c-9fd2-6dbb393c7e13" alt="POI Detail" width="300"/>
 
 ---
 
@@ -34,10 +35,10 @@ Students can view current and upcoming campus events through the events screen. 
 ### Screenshots
 
 **Event List**  
-<img src="https://github.com/user-attachments/assets/ea11b070-e8b9-4c6e-9a53-64e1157cd752" alt="Events List" width="300"/>
+<img src="https://github.com/user-attachments/assets/1341b636-8c48-491c-9d83-a75d076e6d8c" alt="Events List" width="300"/>
 
 **Event Details View**  
-<img src="https://github.com/user-attachments/assets/5165e7d5-e0b1-4333-b8e5-de43caf0e46c" alt="Event Details" width="300"/>
+<img src="https://github.com/user-attachments/assets/84cbac70-9762-46df-9454-2851549fe10a" alt="Event Details" width="300"/>
 
 ---
 
@@ -49,11 +50,6 @@ Powered by **Gemini SDK**, this chatbot allows users to ask natural language que
 - Users can ask: “Where is the gym?”, “Tell me about Snell Library”, etc.
 - Pre-loaded question suggestions appear as clickable chips.
 - Smart responses based on campus-related queries.
-
-### Screenshots
-
-**Chatbot Interface with Response**  
-<img src="https://github.com/user-attachments/assets/e2a684c2-2efc-483c-b60b-f78f480b6000" alt="Chatbot View" width="300"/>
 
 ---
 
@@ -69,10 +65,28 @@ All users must authenticate before using the tour, chatbot, or event features. J
 ### Screenshots
 
 **Register Screen**  
-<img src="https://github.com/user-attachments/assets/89d5e780-4836-4a29-b0f2-eb136d05c2f2" alt="Signup Screen" width="300"/>
+<img src="https://github.com/user-attachments/assets/c06443b2-71c8-4cee-bcd1-cb7596391086" alt="Signup Screen" width="300"/>
 
 **Login Screen**  
-<img src="https://github.com/user-attachments/assets/7dbeb29d-2fe0-45ca-899c-748ccbcc4027" alt="Login Screen" width="300"/>
+<img src="https://github.com/user-attachments/assets/6271ca72-1e15-4a26-a058-3fe3bb191749" alt="Login Screen" width="300"/>
 
 **Forgot Password Screen**  
-<img src="https://github.com/user-attachments/assets/eedcb4a0-97f8-4f19-976f-a3ac35cf9844" alt="Forgot Password" width="300"/>
+<img src="https://github.com/user-attachments/assets/0458fefc-5837-4403-acd8-ead6d8d38c7d" alt="Forgot Password" width="300"/>
+<img src="https://github.com/user-attachments/assets/24e5ec4e-7527-4456-8df2-bbebc25065c2" alt="Enter OTP" width="300"/>
+
+---
+
+## 9. Profile Screen
+
+The profile screen lets users view their personal details and log out from the app securely.
+
+### Features
+- Displays user’s full name and registered email.
+- Option to securely log out and return to login screen.
+
+### Screenshot
+
+**Profile Screen**  
+<img src="https://github.com/user-attachments/assets/0e4ded17-bd93-45f4-b1db-4d1b54b79e8e" alt="Profile Screen" width="300"/>
+
+---
