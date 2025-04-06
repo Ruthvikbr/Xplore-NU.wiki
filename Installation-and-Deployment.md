@@ -5,7 +5,7 @@ This page will guide you on how to run the **Xplore NU Android app** locally or 
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-org>/xplore-nu.git
+git clone https://github.com/Ruthvikbr/xplore-nu.git
 cd xplore-nu
 ```
 
